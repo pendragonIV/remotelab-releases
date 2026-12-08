@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light dark" />
+  <title>RemoteLab — Tải về</title>
+  <meta name="description" content="Điều khiển máy tính từ xa gọn nhẹ, mượt mà — tải bản cài đặt RemoteLab cho Windows." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3CclipPath id='c'%3E%3Crect x='32' y='48' width='448' height='416' rx='92'/%3E%3C/clipPath%3E%3C/defs%3E%3Cg clip-path='url(%23c)'%3E%3Cg transform='rotate(-45 256 256)' fill='%23007AFF'%3E%3Crect x='-200' y='-200' width='912' height='444'/%3E%3Crect x='-200' y='274' width='912' height='40'/%3E%3Crect x='-200' y='352' width='912' height='40'/%3E%3Crect x='-200' y='440' width='912' height='220'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E" />
+  <style>
+    :root {
+      --bg: #f5f6f8;
+      --glow: rgba(0, 122, 255, 0.11);
+      --surface: #ffffff;
+      --border: rgba(15, 23, 42, 0.08);
+      --border-hover: rgba(15, 23, 42, 0.16);
+      --text: #0f172a;
+      --text-2: #334155;
+      --muted: #64748b;
+      --accent: #007aff;
+      --accent-hover: #0066d6;
+      --accent-shadow: rgba(0, 122, 255, 0.30);
+      --logo-fill: #111214;
+      --card-shadow: 0 16px 36px rgba(15, 23, 42, 0.08), 0 2px 6px rgba(15, 23, 42, 0.04);
+      --notes-shadow: 0 12px 30px rgba(15, 23, 42, 0.06);
+    }
+
+    :root[data-theme="dark"] {
+      --bg: #111318;
+      --glow: rgba(59, 130, 246, 0.16);
+      --surface: #181c24;
+      --border: rgba(255, 255, 255, 0.09);
+      --border-hover: rgba(255, 255, 255, 0.18);
+      --text: #f8fafc;
+      --text-2: #cbd5e1;
+      --muted: #94a3b8;
+      --accent: #3b82f6;
+      --accent-hover: #60a5fa;
+      --accent-shadow: rgba(59, 130, 246, 0.32);
+      --logo-fill: #ffffff;
+      --card-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+      --notes-shadow: 0 14px 36px rgba(0, 0, 0, 0.38);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html, body {
+      min-height: 100%;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: radial-gradient(circle at 50% 8%, var(--glow), transparent 55%), var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 36px 20px 28px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    main {
+      width: 100%;
+      max-width: 420px;
+      text-align: center;
+      margin: auto 0;
+    }
+
+    .logo-box {
+      width: 72px;
+      height: 72px;
+      border-radius: 22px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      display: grid;
+      place-items: center;
+      margin: 0 auto 20px;
+      box-shadow: var(--card-shadow);
+    }
+
+    .logo-mark {
+      width: 42px;
+      height: 42px;
+      display: block;
+    }
+
+    .logo-mark .slice {
+      fill: var(--logo-fill);
+    }
+
+    h1 {
+      font-size: 30px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      font-size: 14.5px;
+      color: var(--muted);
+      margin-bottom: 28px;
+    }
+
+    .subtitle strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .dl-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      max-width: 300px;
+      padding: 15px 24px;
+      border-radius: 999px;
+      background: var(--accent);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 15.5px;
+      box-shadow: 0 10px 28px var(--accent-shadow);
+      transition: background 0.15s ease, transform 0.12s ease, box-shadow 0.15s ease;
+    }
+
+    .dl-btn:hover {
+      background: var(--accent-hover);
+      transform: translateY(-1px);
+    }
+
+    .dl-btn:active {
+      transform: scale(0.98);
+    }
+
+    .meta {
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-top: 12px;
+    }
+
+    .notes-toggle {
+      margin-top: 22px;
+      background: transparent;
+      border: none;
+      color: var(--accent);
+      font: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      padding: 6px 12px;
+      border-radius: 999px;
+      transition: background 0.15s ease;
+    }
+
+    .notes-toggle:hover {
+      background: var(--glow);
+    }
+
+    .notes-panel {
+      margin-top: 12px;
+      text-align: left;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 18px 20px;
+      box-shadow: var(--notes-shadow);
+      display: none;
+    }
+
+    .notes-panel.open {
+      display: block;
+      animation: fadeSlide 0.18s ease-out;
+    }
+
+    @keyframes fadeSlide {
+      from { opacity: 0; transform: translateY(-4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .notes-list {
+      list-style: none;
+      display: grid;
+      gap: 8px;
+      font-size: 13.5px;
+      color: var(--text-2);
+    }
+
+    .notes-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .notes-list li::before {
+      content: "";
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--accent);
+      flex: none;
+      margin-top: 9px;
+    }
+
+    footer {
+      margin-top: 32px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .subtle-btn {
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--muted);
+      font: inherit;
+      font-size: 12px;
+      border-radius: 999px;
+      padding: 4px 11px;
+      cursor: pointer;
+      transition: color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .subtle-btn:hover {
+      color: var(--text);
+      border-color: var(--border-hover);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="logo-box" aria-hidden="true">
+      <svg class="logo-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+        <defs><clipPath id="rl-clip"><rect x="32" y="48" width="448" height="416" rx="92"/></clipPath></defs>
+        <g clip-path="url(#rl-clip)">
+          <g transform="rotate(-45 256 256)" class="slice">
+            <rect x="-200" y="-200" width="912" height="444"/>
+            <rect x="-200" y="274" width="912" height="40"/>
+            <rect x="-200" y="352" width="912" height="40"/>
+            <rect x="-200" y="440" width="912" height="220"/>
+          </g>
+        </g>
+      </svg>
+    </div>
+
+    <h1>RemoteLab</h1>
+    <p class="subtitle" id="subtitle">Điều khiển máy tính từ xa · Bản mới nhất <strong id="verText">v2.1.2</strong></p>
+
+    <a class="dl-btn" id="dlBtn" href="https://github.com/pendragonIV/remotelab-releases/releases/download/v2.1.2/RemoteLab-Setup.exe">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+        <polyline points="7 10 12 15 17 10"/>
+        <line x1="12" y1="15" x2="12" y2="3"/>
+      </svg>
+      <span id="dlLabel">Tải cho Windows</span>
+    </a>
+
+    <div class="meta" id="meta">11.4 MB · Windows 10/11 · Mở file rồi bấm Yes</div>
+
+    <button class="notes-toggle" id="notesToggle" type="button" aria-expanded="false" aria-controls="notesPanel">
+      Xem có gì mới trong v2.1.2 ▾
+    </button>
+
+    <section class="notes-panel" id="notesPanel" aria-label="Ghi chú cập nhật">
+      <ul class="notes-list" id="notesList"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <button class="subtle-btn" id="themeBtn" type="button" aria-label="Đổi giao diện Sáng/Tối">☾ Tối</button>
+    <button class="subtle-btn" id="langBtn" type="button">English</button>
+  </footer>
+
+  <script>
+    const state = {
+      lang: 'vi',
+      open: false,
+      version: '2.1.2',
+      sizeMB: '11.4 MB',
+      downloadUrl: 'https://github.com/pendragonIV/remotelab-releases/releases/download/v2.1.2/RemoteLab-Setup.exe',
+      notes: [
+        'Sửa lỗi không đăng nhập được tài khoản Google trên một số máy Windows.',
+        'Hỗ trợ nghe âm thanh từ xa và hiển thị chữ, màu sắc màn hình sắc nét hơn.',
+        'Tối ưu kết nối nhanh và ổn định hơn trên mạng 4G hoặc mạng công ty.',
+        'Tự động cập nhật mượt mà, giữ nguyên toàn bộ máy đã liên kết.',
+      ],
+    };
+
+    const copy = {
+      vi: {
+        title: 'RemoteLab — Tải về',
+        subtitle: (v) => `Điều khiển máy tính từ xa · Bản mới nhất <strong>v${v}</strong>`,
+        dl: 'Tải cho Windows',
+        meta: (s) => `${s} · Windows 10/11 · Mở file rồi bấm Yes`,
+        toggleOpen: 'Ẩn ghi chú cập nhật ▴',
+        toggleClosed: (v) => `Xem có gì mới trong v${v} ▾`,
+        themeDark: '☾ Tối',
+        themeLight: '☀ Sáng',
+        langBtn: 'English',
+      },
+      en: {
+        title: 'RemoteLab — Download',
+        subtitle: (v) => `Lightweight remote desktop · Latest <strong>v${v}</strong>`,
+        dl: 'Download for Windows',
+        meta: (s) => `${s} · Windows 10/11 · Open & click Yes`,
+        toggleOpen: 'Hide release notes ▴',
+        toggleClosed: (v) => `What's new in v${v} ▾`,
+        themeDark: '☾ Dark',
+        themeLight: '☀ Light',
+        langBtn: 'Tiếng Việt',
+      },
+    };
+
+    function getTheme() {
+      return document.documentElement.getAttribute('data-theme') || 'light';
+    }
+
+    function applyTheme(mode) {
+      document.documentElement.setAttribute('data-theme', mode);
+      try { localStorage.setItem('rl-dl-theme', mode); } catch (_) {}
+      render();
+    }
+
+    function initTheme() {
+      let saved = null;
+      try { saved = localStorage.getItem('rl-dl-theme'); } catch (_) {}
+      if (saved === 'dark' || saved === 'light') {
+        document.documentElement.setAttribute('data-theme', saved);
+      } else {
+        const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.setAttribute('data-theme', prefersDark ? 'dark' : 'light');
+      }
+    }
+
+    function render() {
+      const c = copy[state.lang];
+      const dark = getTheme() === 'dark';
+      document.documentElement.lang = state.lang;
+      document.title = c.title;
+      document.getElementById('subtitle').innerHTML = c.subtitle(state.version);
+      document.getElementById('dlBtn').href = state.downloadUrl;
+      document.getElementById('dlLabel').textContent = c.dl;
+      document.getElementById('meta').textContent = c.meta(state.sizeMB);
+      const toggle = document.getElementById('notesToggle');
+      toggle.textContent = state.open ? c.toggleOpen : c.toggleClosed(state.version);
+      toggle.setAttribute('aria-expanded', String(state.open));
+      const panel = document.getElementById('notesPanel');
+      panel.classList.toggle('open', state.open);
+      const list = document.getElementById('notesList');
+      list.innerHTML = '';
+      for (const item of state.notes) {
+        const li = document.createElement('li');
+        li.textContent = item;
+        list.appendChild(li);
+      }
+      document.getElementById('themeBtn').textContent = dark ? c.themeLight : c.themeDark;
+      document.getElementById('langBtn').textContent = c.langBtn;
+    }
+
+    document.getElementById('notesToggle').addEventListener('click', () => {
+      state.open = !state.open;
+      render();
+    });
+
+    document.getElementById('themeBtn').addEventListener('click', () => {
+      applyTheme(getTheme() === 'dark' ? 'light' : 'dark');
+    });
+
+    document.getElementById('langBtn').addEventListener('click', () => {
+      state.lang = state.lang === 'vi' ? 'en' : 'vi';
+      render();
+    });
+
+    initTheme();
+    render();
+
+    fetch('./latest.json?t=' + Math.floor(Date.now() / 60000))
+      .then((r) => (r.ok ? r.json() : null))
+      .then((d) => {
+        if (!d || !d.version || !d.downloadUrl) return;
+        state.version = d.version;
+        if (d.sizeMB) state.sizeMB = d.sizeMB;
+        state.downloadUrl = d.downloadUrl;
+        if (Array.isArray(d.notes) && d.notes.length) state.notes = d.notes;
+        render();
+      })
+      .catch(() => {});
+  </script>
+</body>
+</html>
