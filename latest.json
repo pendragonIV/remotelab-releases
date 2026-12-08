@@ -1,0 +1,14 @@
+{
+  "version": "2.1.2",
+  "releasedAt": "2026-12-08T15:02:33Z",
+  "fileName": "RemoteLab-Setup.exe",
+  "sizeBytes": 11997696,
+  "sizeMB": "11.4 MB",
+  "downloadUrl": "https://github.com/pendragonIV/remotelab-releases/releases/download/v2.1.2/RemoteLab-Setup.exe",
+  "notes": [
+    "Sửa lỗi không đăng nhập được tài khoản Google trên một số máy Windows.",
+    "Hỗ trợ nghe âm thanh từ xa và hiển thị chữ, màu sắc màn hình sắc nét hơn.",
+    "Tối ưu kết nối nhanh và ổn định hơn trên mạng 4G hoặc mạng công ty.",
+    "Tự động cập nhật mượt mà, giữ nguyên toàn bộ máy đã liên kết."
+  ]
+}
