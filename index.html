@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="color-scheme" content="light dark" />
   <title>RemoteLab — Tải về</title>
-  <meta name="description" content="Điều khiển máy tính từ xa gọn nhẹ, mượt mà — tải bản cài đặt RemoteLab cho Windows." />
+  <meta name="description" content="Điều khiển máy tính từ xa gọn nhẹ, mượt mà — tải RemoteLab cho Windows, macOS và iOS." />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3CclipPath id='c'%3E%3Crect x='32' y='48' width='448' height='416' rx='92'/%3E%3C/clipPath%3E%3C/defs%3E%3Cg clip-path='url(%23c)'%3E%3Cg transform='rotate(-45 256 256)' fill='%23007AFF'%3E%3Crect x='-200' y='-200' width='912' height='444'/%3E%3Crect x='-200' y='274' width='912' height='40'/%3E%3Crect x='-200' y='352' width='912' height='40'/%3E%3Crect x='-200' y='440' width='912' height='220'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E" />
   <style>
     :root {
@@ -43,10 +43,7 @@
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
-
-    html, body {
-      min-height: 100%;
-    }
+    html, body { min-height: 100%; }
 
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
@@ -65,7 +62,7 @@
 
     main {
       width: 100%;
-      max-width: 420px;
+      max-width: 440px;
       text-align: center;
       margin: auto 0;
     }
@@ -82,15 +79,8 @@
       box-shadow: var(--card-shadow);
     }
 
-    .logo-mark {
-      width: 42px;
-      height: 42px;
-      display: block;
-    }
-
-    .logo-mark .slice {
-      fill: var(--logo-fill);
-    }
+    .logo-mark { width: 42px; height: 42px; display: block; }
+    .logo-mark .slice { fill: var(--logo-fill); }
 
     h1 {
       font-size: 30px;
@@ -103,12 +93,38 @@
     .subtitle {
       font-size: 14.5px;
       color: var(--muted);
-      margin-bottom: 28px;
+      margin-bottom: 22px;
+    }
+    .subtitle strong { color: var(--text); font-weight: 600; }
+
+    .plat-tabs {
+      display: inline-flex;
+      gap: 4px;
+      padding: 4px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      margin-bottom: 18px;
+      box-shadow: var(--notes-shadow);
     }
 
-    .subtitle strong {
-      color: var(--text);
+    .plat-tab {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font: inherit;
+      font-size: 13px;
       font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .plat-tab:hover { color: var(--text); }
+    .plat-tab.active {
+      background: var(--accent);
+      color: #ffffff;
     }
 
     .dl-btn {
@@ -117,7 +133,7 @@
       justify-content: center;
       gap: 10px;
       width: 100%;
-      max-width: 300px;
+      max-width: 312px;
       padding: 15px 24px;
       border-radius: 999px;
       background: var(--accent);
@@ -129,14 +145,8 @@
       transition: background 0.15s ease, transform 0.12s ease, box-shadow 0.15s ease;
     }
 
-    .dl-btn:hover {
-      background: var(--accent-hover);
-      transform: translateY(-1px);
-    }
-
-    .dl-btn:active {
-      transform: scale(0.98);
-    }
+    .dl-btn:hover { background: var(--accent-hover); transform: translateY(-1px); }
+    .dl-btn:active { transform: scale(0.98); }
 
     .meta {
       font-size: 12.5px;
@@ -144,8 +154,33 @@
       margin-top: 12px;
     }
 
+    .alt-links {
+      margin-top: 14px;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .alt-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 13px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text-2);
+      text-decoration: none;
+      font-size: 12.5px;
+      font-weight: 500;
+      transition: border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .alt-btn:hover { border-color: var(--border-hover); color: var(--text); }
+
     .notes-toggle {
-      margin-top: 22px;
+      margin-top: 20px;
       background: transparent;
       border: none;
       color: var(--accent);
@@ -157,10 +192,7 @@
       border-radius: 999px;
       transition: background 0.15s ease;
     }
-
-    .notes-toggle:hover {
-      background: var(--glow);
-    }
+    .notes-toggle:hover { background: var(--glow); }
 
     .notes-panel {
       margin-top: 12px;
@@ -172,11 +204,7 @@
       box-shadow: var(--notes-shadow);
       display: none;
     }
-
-    .notes-panel.open {
-      display: block;
-      animation: fadeSlide 0.18s ease-out;
-    }
+    .notes-panel.open { display: block; animation: fadeSlide 0.18s ease-out; }
 
     @keyframes fadeSlide {
       from { opacity: 0; transform: translateY(-4px); }
@@ -190,13 +218,7 @@
       font-size: 13.5px;
       color: var(--text-2);
     }
-
-    .notes-list li {
-      display: flex;
-      align-items: flex-start;
-      gap: 10px;
-    }
-
+    .notes-list li { display: flex; align-items: flex-start; gap: 10px; }
     .notes-list li::before {
       content: "";
       width: 5px;
@@ -227,11 +249,7 @@
       cursor: pointer;
       transition: color 0.15s ease, border-color 0.15s ease;
     }
-
-    .subtle-btn:hover {
-      color: var(--text);
-      border-color: var(--border-hover);
-    }
+    .subtle-btn:hover { color: var(--text); border-color: var(--border-hover); }
   </style>
 </head>
 <body>
@@ -251,21 +269,31 @@
     </div>
 
     <h1>RemoteLab</h1>
-    <p class="subtitle" id="subtitle">Điều khiển máy tính từ xa · Bản mới nhất <strong id="verText">v2.1.2</strong></p>
+    <p class="subtitle" id="subtitle">Điều khiển máy tính từ xa · Bản mới nhất <strong id="verText">v2.2.0</strong></p>
 
-    <a class="dl-btn" id="dlBtn" href="https://github.com/pendragonIV/remotelab-releases/releases/download/v2.1.2/RemoteLab-Setup.exe">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
-        <polyline points="7 10 12 15 17 10"/>
-        <line x1="12" y1="15" x2="12" y2="3"/>
-      </svg>
-      <span id="dlLabel">Tải cho Windows</span>
-    </a>
+    <div class="plat-tabs" role="tablist" aria-label="Chọn hệ điều hành">
+      <button class="plat-tab" id="tabWin" type="button" data-plat="windows">Windows</button>
+      <button class="plat-tab" id="tabMac" type="button" data-plat="macos">macOS</button>
+      <button class="plat-tab" id="tabIos" type="button" data-plat="ios">iOS</button>
+    </div>
+
+    <div>
+      <a class="dl-btn" id="dlBtn" href="https://github.com/pendragonIV/remotelab-releases/releases/latest/download/RemoteLab-Setup.exe">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+          <polyline points="7 10 12 15 17 10"/>
+          <line x1="12" y1="15" x2="12" y2="3"/>
+        </svg>
+        <span id="dlLabel">Tải cho Windows</span>
+      </a>
+    </div>
 
     <div class="meta" id="meta">11.4 MB · Windows 10/11 · Mở file rồi bấm Yes</div>
 
+    <div class="alt-links" id="altLinks"></div>
+
     <button class="notes-toggle" id="notesToggle" type="button" aria-expanded="false" aria-controls="notesPanel">
-      Xem có gì mới trong v2.1.2 ▾
+      Xem có gì mới trong v2.2.0 ▾
     </button>
 
     <section class="notes-panel" id="notesPanel" aria-label="Ghi chú cập nhật">
@@ -279,17 +307,41 @@
   </footer>
 
   <script>
+    function detectPlatform() {
+      const ua = navigator.userAgent || '';
+      const plat = navigator.userAgentData?.platform || navigator.platform || '';
+      if (/iPhone|iPad|iPod/i.test(ua) || (/Mac/i.test(plat) && navigator.maxTouchPoints > 1)) {
+        return 'ios';
+      }
+      if (/Mac/i.test(plat) || /Macintosh|Mac OS X/i.test(ua)) {
+        return 'macos';
+      }
+      return 'windows';
+    }
+
     const state = {
       lang: 'vi',
       open: false,
-      version: '2.1.2',
-      sizeMB: '11.4 MB',
-      downloadUrl: 'https://github.com/pendragonIV/remotelab-releases/releases/download/v2.1.2/RemoteLab-Setup.exe',
+      platform: detectPlatform(),
+      version: '2.2.0',
+      platforms: {
+        windows: {
+          sizeMB: '11.4 MB',
+          downloadUrl: 'https://github.com/pendragonIV/remotelab-releases/releases/latest/download/RemoteLab-Setup.exe',
+        },
+        macos: {
+          sizeMB: '14 MB',
+          downloadUrl: 'https://github.com/pendragonIV/remotelab-releases/releases/latest/download/RemoteLab-macOS-universal.dmg',
+          minOs: '13.0',
+        },
+        ios: {
+          webUrl: 'https://remote.assetlab.duckdns.org/',
+        },
+      },
       notes: [
-        'Sửa lỗi không đăng nhập được tài khoản Google trên một số máy Windows.',
-        'Hỗ trợ nghe âm thanh từ xa và hiển thị chữ, màu sắc màn hình sắc nét hơn.',
-        'Tối ưu kết nối nhanh và ổn định hơn trên mạng 4G hoặc mạng công ty.',
-        'Tự động cập nhật mượt mà, giữ nguyên toàn bộ máy đã liên kết.',
+        'Hỗ trợ đầy đủ macOS 13+ (Apple Silicon & Intel) 2 chiều với VideoToolbox & Metal mượt mà.',
+        'Hỗ trợ điều khiển từ iPhone / iPad (iOS) với giao diện 60fps & gõ tiếng Việt.',
+        'Tự động cập nhật bảo mật bằng chữ ký ECDSA P-256, giữ nguyên toàn bộ máy đã liên kết.',
       ],
     };
 
@@ -297,8 +349,15 @@
       vi: {
         title: 'RemoteLab — Tải về',
         subtitle: (v) => `Điều khiển máy tính từ xa · Bản mới nhất <strong>v${v}</strong>`,
-        dl: 'Tải cho Windows',
-        meta: (s) => `${s} · Windows 10/11 · Mở file rồi bấm Yes`,
+        dlWin: 'Tải cho Windows',
+        dlMac: 'Tải cho macOS',
+        dlIos: 'Mở bản iOS (Web App)',
+        metaWin: (s) => `${s} · Windows 10/11 · Mở file rồi bấm Yes`,
+        metaMac: (s) => `${s} · macOS 13+ (M1–M4 & Intel) · Kéo vào Applications, lần đầu chọn Open Anyway`,
+        metaIos: () => 'iPhone / iPad (iOS) · Mở bằng Safari → Chia sẻ → Thêm vào MH chính',
+        altWin: 'Bản Windows (.exe)',
+        altMac: 'Bản macOS (.dmg)',
+        altIos: 'Mở trên iOS (iPhone/iPad)',
         toggleOpen: 'Ẩn ghi chú cập nhật ▴',
         toggleClosed: (v) => `Xem có gì mới trong v${v} ▾`,
         themeDark: '☾ Tối',
@@ -308,8 +367,15 @@
       en: {
         title: 'RemoteLab — Download',
         subtitle: (v) => `Lightweight remote desktop · Latest <strong>v${v}</strong>`,
-        dl: 'Download for Windows',
-        meta: (s) => `${s} · Windows 10/11 · Open & click Yes`,
+        dlWin: 'Download for Windows',
+        dlMac: 'Download for macOS',
+        dlIos: 'Open iOS Web App',
+        metaWin: (s) => `${s} · Windows 10/11 · Open & click Yes`,
+        metaMac: (s) => `${s} · macOS 13+ (Apple Silicon & Intel) · Drag to Applications, first open via Open Anyway`,
+        metaIos: () => 'iPhone / iPad (iOS) · Open in Safari → Share → Add to Home Screen',
+        altWin: 'Windows (.exe)',
+        altMac: 'macOS (.dmg)',
+        altIos: 'iOS (iPhone/iPad)',
         toggleOpen: 'Hide release notes ▴',
         toggleClosed: (v) => `What's new in v${v} ▾`,
         themeDark: '☾ Dark',
@@ -345,9 +411,52 @@
       document.documentElement.lang = state.lang;
       document.title = c.title;
       document.getElementById('subtitle').innerHTML = c.subtitle(state.version);
-      document.getElementById('dlBtn').href = state.downloadUrl;
-      document.getElementById('dlLabel').textContent = c.dl;
-      document.getElementById('meta').textContent = c.meta(state.sizeMB);
+
+      document.querySelectorAll('.plat-tab').forEach((btn) => {
+        btn.classList.toggle('active', btn.dataset.plat === state.platform);
+      });
+
+      const dlBtn = document.getElementById('dlBtn');
+      const dlLabel = document.getElementById('dlLabel');
+      const meta = document.getElementById('meta');
+
+      if (state.platform === 'macos') {
+        const p = state.platforms.macos;
+        dlBtn.href = p.downloadUrl;
+        dlBtn.removeAttribute('target');
+        dlLabel.textContent = c.dlMac;
+        meta.textContent = c.metaMac(p.sizeMB);
+      } else if (state.platform === 'ios') {
+        const p = state.platforms.ios;
+        dlBtn.href = p.webUrl;
+        dlBtn.target = '_blank';
+        dlBtn.rel = 'noopener';
+        dlLabel.textContent = c.dlIos;
+        meta.textContent = c.metaIos();
+      } else {
+        const p = state.platforms.windows;
+        dlBtn.href = p.downloadUrl;
+        dlBtn.removeAttribute('target');
+        dlLabel.textContent = c.dlWin;
+        meta.textContent = c.metaWin(p.sizeMB);
+      }
+
+      const alt = document.getElementById('altLinks');
+      alt.innerHTML = '';
+      const alts = [
+        { id: 'windows', label: c.altWin, href: state.platforms.windows.downloadUrl },
+        { id: 'macos', label: c.altMac, href: state.platforms.macos.downloadUrl },
+        { id: 'ios', label: c.altIos, href: state.platforms.ios.webUrl, external: true },
+      ].filter((x) => x.id !== state.platform);
+      for (const item of alts) {
+        const a = document.createElement('a');
+        a.className = 'alt-btn';
+        a.href = item.href;
+        if (item.external) { a.target = '_blank'; a.rel = 'noopener'; }
+        a.textContent = item.label;
+        alt.appendChild(a);
+      }
+
       const toggle = document.getElementById('notesToggle');
       toggle.textContent = state.open ? c.toggleOpen : c.toggleClosed(state.version);
       toggle.setAttribute('aria-expanded', String(state.open));
@@ -363,6 +472,13 @@
       document.getElementById('themeBtn').textContent = dark ? c.themeLight : c.themeDark;
       document.getElementById('langBtn').textContent = c.langBtn;
     }
+
+    document.querySelectorAll('.plat-tab').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        state.platform = btn.dataset.plat;
+        render();
+      });
+    });
 
     document.getElementById('notesToggle').addEventListener('click', () => {
       state.open = !state.open;
@@ -384,10 +500,19 @@
     fetch('./latest.json?t=' + Math.floor(Date.now() / 60000))
       .then((r) => (r.ok ? r.json() : null))
       .then((d) => {
-        if (!d || !d.version || !d.downloadUrl) return;
+        if (!d || !d.version) return;
         state.version = d.version;
-        if (d.sizeMB) state.sizeMB = d.sizeMB;
-        state.downloadUrl = d.downloadUrl;
+        if (d.downloadUrl) state.platforms.windows.downloadUrl = d.downloadUrl;
+        if (d.sizeMB) state.platforms.windows.sizeMB = d.sizeMB;
+        if (d.platforms?.windows?.downloadUrl) {
+          state.platforms.windows = { ...state.platforms.windows, ...d.platforms.windows };
+        }
+        if (d.platforms?.macos?.downloadUrl) {
+          state.platforms.macos = { ...state.platforms.macos, ...d.platforms.macos };
+        }
+        if (d.platforms?.ios?.webUrl) {
+          state.platforms.ios = { ...state.platforms.ios, ...d.platforms.ios };
+        }
         if (Array.isArray(d.notes) && d.notes.length) state.notes = d.notes;
         render();
       })
