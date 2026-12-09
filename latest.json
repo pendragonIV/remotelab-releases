@@ -1,14 +1,14 @@
 {
-  "version": "2.1.3",
-  "releasedAt": "2026-12-09T01:58:02.801Z",
+  "version": "2.1.4",
+  "releasedAt": "2026-12-09T07:15:29.788Z",
   "fileName": "RemoteLab-Setup.exe",
-  "sizeBytes": 11998720,
-  "sizeMB": "11.4 MB",
-  "downloadUrl": "https://github.com/pendragonIV/remotelab-releases/releases/download/v2.1.3/RemoteLab-Setup.exe",
+  "sizeBytes": 12060160,
+  "sizeMB": "11.5 MB",
+  "downloadUrl": "https://github.com/pendragonIV/remotelab-releases/releases/download/v2.1.4/RemoteLab-Setup.exe",
   "notes": [
-    "Tự động bật chế độ Admin & UAC ngay trong lúc cài đặt lần đầu (chỉ cần bấm đồng ý 1 lần duy nhất) để thao tác được mọi cửa sổ hệ thống, ứng dụng chạy quyền Admin và màn hình khóa.",
-    "Nếu bấm từ chối quyền Admin, ứng dụng vẫn cài đặt và hoạt động bình thường ở chế độ User.",
-    "Sửa lỗi không đăng nhập được tài khoản Google trên một số máy Windows.",
-    "Tự động cập nhật nền mượt mà, không hỏi lại quyền Admin."
+    "Sửa triệt để lỗi RemoteLab tự thoát hoặc ngừng chạy ngầm trên một số máy Windows (chống tự đóng khi trình diệt virus quét chậm lúc tự cập nhật và không ngắt phiên khi đang điều khiển máy khác).",
+    "Giữ máy luôn trực tuyến ổn định khi khởi động cùng Windows, tự phục hồi biểu tượng khay hệ thống và tự tiếp quản nếu dịch vụ nền tạm dừng.",
+    "Tự động bật chế độ Admin & UAC ngay trong lúc cài đặt lần đầu để thao tác được mọi cửa sổ hệ thống và màn hình khóa.",
+    "Bổ sung tệp nhật ký lỗi gọn nhẹ giúp kiểm tra nhanh nếu có sự cố từ phần mềm diệt virus trên máy."
   ]
 }
