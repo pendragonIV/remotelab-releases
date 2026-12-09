@@ -1,14 +1,33 @@
 {
-  "version": "2.1.4",
-  "releasedAt": "2026-12-09T07:15:29.788Z",
+  "version": "2.2.0",
+  "releasedAt": "2026-12-09T10:19:10.019Z",
   "fileName": "RemoteLab-Setup.exe",
-  "sizeBytes": 12060160,
-  "sizeMB": "11.5 MB",
-  "downloadUrl": "https://github.com/pendragonIV/remotelab-releases/releases/download/v2.1.4/RemoteLab-Setup.exe",
+  "sizeBytes": 12490240,
+  "sizeMB": "11.9 MB",
+  "downloadUrl": "https://github.com/pendragonIV/remotelab-releases/releases/download/v2.2.0/RemoteLab-Setup.exe",
+  "platforms": {
+    "windows": {
+      "fileName": "RemoteLab-Setup.exe",
+      "sizeBytes": 12490240,
+      "sizeMB": "11.9 MB",
+      "downloadUrl": "https://github.com/pendragonIV/remotelab-releases/releases/download/v2.2.0/RemoteLab-Setup.exe"
+    },
+    "ios": {
+      "webUrl": "https://remote.assetlab.duckdns.org/"
+    },
+    "macos": {
+      "fileName": "RemoteLab-macOS-universal.dmg",
+      "sizeBytes": 16311391,
+      "sizeMB": "15.6 MB",
+      "downloadUrl": "https://github.com/pendragonIV/remotelab-releases/releases/download/v2.2.0/RemoteLab-macOS-universal.dmg",
+      "updateUrl": "https://github.com/pendragonIV/remotelab-releases/releases/download/v2.2.0/RemoteLab-macOS-universal.tar.gz",
+      "minOs": "13.0"
+    }
+  },
   "notes": [
-    "Sửa triệt để lỗi RemoteLab tự thoát hoặc ngừng chạy ngầm trên một số máy Windows (chống tự đóng khi trình diệt virus quét chậm lúc tự cập nhật và không ngắt phiên khi đang điều khiển máy khác).",
-    "Giữ máy luôn trực tuyến ổn định khi khởi động cùng Windows, tự phục hồi biểu tượng khay hệ thống và tự tiếp quản nếu dịch vụ nền tạm dừng.",
-    "Tự động bật chế độ Admin & UAC ngay trong lúc cài đặt lần đầu để thao tác được mọi cửa sổ hệ thống và màn hình khóa.",
-    "Bổ sung tệp nhật ký lỗi gọn nhẹ giúp kiểm tra nhanh nếu có sự cố từ phần mềm diệt virus trên máy."
+    "Tối ưu mạnh tốc độ hiển thị và độ mượt trên cả trình duyệt Web lẫn ứng dụng máy tính (giảm giật lag, phản hồi chuột và phím nhanh hơn trên mạng Wi-Fi, 4G và đường truyền qua trạm trung chuyển).",
+    "Chính thức hỗ trợ ứng dụng RemoteLab gốc cho macOS (Apple Silicon & Intel) với điều khiển 2 chiều, màn hình mượt và đồng bộ đăng nhập Google 1 chạm.",
+    "Cải thiện khả năng tự thích nghi chất lượng hình ảnh theo tốc độ mạng, giúp giữ hình mượt ổn định mà không bị đứng khung hình.",
+    "Tối ưu máy chủ trung chuyển và giảm tải CPU/RAM khi ứng dụng chạy nền."
   ]
 }
