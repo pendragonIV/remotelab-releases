@@ -1,33 +1,32 @@
 {
-  "version": "2.2.1",
-  "releasedAt": "2026-12-09T11:22:28.154Z",
+  "version": "2.2.2",
+  "releasedAt": "2026-12-09T11:39:00.645Z",
   "fileName": "RemoteLab-Setup.exe",
   "sizeBytes": 12490752,
   "sizeMB": "11.9 MB",
-  "downloadUrl": "https://github.com/pendragonIV/remotelab-releases/releases/download/v2.2.1/RemoteLab-Setup.exe",
+  "downloadUrl": "https://github.com/pendragonIV/remotelab-releases/releases/download/v2.2.2/RemoteLab-Setup.exe",
   "platforms": {
     "windows": {
       "fileName": "RemoteLab-Setup.exe",
       "sizeBytes": 12490752,
       "sizeMB": "11.9 MB",
-      "downloadUrl": "https://github.com/pendragonIV/remotelab-releases/releases/download/v2.2.1/RemoteLab-Setup.exe"
+      "downloadUrl": "https://github.com/pendragonIV/remotelab-releases/releases/download/v2.2.2/RemoteLab-Setup.exe"
     },
     "ios": {
       "webUrl": "https://remote.assetlab.duckdns.org/"
     },
     "macos": {
       "fileName": "RemoteLab-macOS-universal.dmg",
-      "sizeBytes": 16882002,
+      "sizeBytes": 16890848,
       "sizeMB": "16.1 MB",
-      "downloadUrl": "https://github.com/pendragonIV/remotelab-releases/releases/download/v2.2.1/RemoteLab-macOS-universal.dmg",
-      "updateUrl": "https://github.com/pendragonIV/remotelab-releases/releases/download/v2.2.1/RemoteLab-macOS-universal.tar.gz",
+      "downloadUrl": "https://github.com/pendragonIV/remotelab-releases/releases/download/v2.2.2/RemoteLab-macOS-universal.dmg",
+      "updateUrl": "https://github.com/pendragonIV/remotelab-releases/releases/download/v2.2.2/RemoteLab-macOS-universal.tar.gz",
       "minOs": "13.0"
     }
   },
   "notes": [
-    "Đồng bộ giao diện ứng dụng macOS (chế độ Sáng sứ, Tối và nút cài đặt nổi trong cửa sổ điều khiển) giống hệt bản Windows.",
-    "Bổ sung đầy đủ quản lý danh sách chia sẻ Gmail/Link và bảng quản trị hệ thống ngay trên ứng dụng macOS.",
-    "Hiển thị rõ hệ điều hành (Windows / macOS) cho từng máy trong danh sách trên cả hai nền tảng.",
-    "Sửa lỗi hiển thị trạng thái kết nối và đồng bộ chế độ sáng/tối trên macOS."
+    "Sửa triệt để lỗi không cập nhật được trên macOS khi ứng dụng được mở từ file tải về hoặc ổ đĩa cài đặt (tự động cài sang thư mục Ứng dụng và mở lại gọn gàng).",
+    "Cho phép tự động cập nhật nền hoạt động ổn định cả với tài khoản macOS tiêu chuẩn không có quyền quản trị.",
+    "Đồng bộ phiên bản thống nhất cho cả Windows và macOS."
   ]
 }
