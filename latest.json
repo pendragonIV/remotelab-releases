@@ -1,33 +1,33 @@
 {
-  "version": "2.2.0",
-  "releasedAt": "2026-12-09T10:19:10.019Z",
+  "version": "2.2.1",
+  "releasedAt": "2026-12-09T11:22:28.154Z",
   "fileName": "RemoteLab-Setup.exe",
-  "sizeBytes": 12490240,
+  "sizeBytes": 12490752,
   "sizeMB": "11.9 MB",
-  "downloadUrl": "https://github.com/pendragonIV/remotelab-releases/releases/download/v2.2.0/RemoteLab-Setup.exe",
+  "downloadUrl": "https://github.com/pendragonIV/remotelab-releases/releases/download/v2.2.1/RemoteLab-Setup.exe",
   "platforms": {
     "windows": {
       "fileName": "RemoteLab-Setup.exe",
-      "sizeBytes": 12490240,
+      "sizeBytes": 12490752,
       "sizeMB": "11.9 MB",
-      "downloadUrl": "https://github.com/pendragonIV/remotelab-releases/releases/download/v2.2.0/RemoteLab-Setup.exe"
+      "downloadUrl": "https://github.com/pendragonIV/remotelab-releases/releases/download/v2.2.1/RemoteLab-Setup.exe"
     },
     "ios": {
       "webUrl": "https://remote.assetlab.duckdns.org/"
     },
     "macos": {
       "fileName": "RemoteLab-macOS-universal.dmg",
-      "sizeBytes": 16311391,
-      "sizeMB": "15.6 MB",
-      "downloadUrl": "https://github.com/pendragonIV/remotelab-releases/releases/download/v2.2.0/RemoteLab-macOS-universal.dmg",
-      "updateUrl": "https://github.com/pendragonIV/remotelab-releases/releases/download/v2.2.0/RemoteLab-macOS-universal.tar.gz",
+      "sizeBytes": 16882002,
+      "sizeMB": "16.1 MB",
+      "downloadUrl": "https://github.com/pendragonIV/remotelab-releases/releases/download/v2.2.1/RemoteLab-macOS-universal.dmg",
+      "updateUrl": "https://github.com/pendragonIV/remotelab-releases/releases/download/v2.2.1/RemoteLab-macOS-universal.tar.gz",
       "minOs": "13.0"
     }
   },
   "notes": [
-    "Tối ưu mạnh tốc độ hiển thị và độ mượt trên cả trình duyệt Web lẫn ứng dụng máy tính (giảm giật lag, phản hồi chuột và phím nhanh hơn trên mạng Wi-Fi, 4G và đường truyền qua trạm trung chuyển).",
-    "Chính thức hỗ trợ ứng dụng RemoteLab gốc cho macOS (Apple Silicon & Intel) với điều khiển 2 chiều, màn hình mượt và đồng bộ đăng nhập Google 1 chạm.",
-    "Cải thiện khả năng tự thích nghi chất lượng hình ảnh theo tốc độ mạng, giúp giữ hình mượt ổn định mà không bị đứng khung hình.",
-    "Tối ưu máy chủ trung chuyển và giảm tải CPU/RAM khi ứng dụng chạy nền."
+    "Đồng bộ giao diện ứng dụng macOS (chế độ Sáng sứ, Tối và nút cài đặt nổi trong cửa sổ điều khiển) giống hệt bản Windows.",
+    "Bổ sung đầy đủ quản lý danh sách chia sẻ Gmail/Link và bảng quản trị hệ thống ngay trên ứng dụng macOS.",
+    "Hiển thị rõ hệ điều hành (Windows / macOS) cho từng máy trong danh sách trên cả hai nền tảng.",
+    "Sửa lỗi hiển thị trạng thái kết nối và đồng bộ chế độ sáng/tối trên macOS."
   ]
 }
