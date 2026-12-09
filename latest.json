@@ -1,14 +1,14 @@
 {
-  "version": "2.1.2",
-  "releasedAt": "2026-12-08T15:02:33Z",
+  "version": "2.1.3",
+  "releasedAt": "2026-12-09T01:58:02.801Z",
   "fileName": "RemoteLab-Setup.exe",
-  "sizeBytes": 11997696,
+  "sizeBytes": 11998720,
   "sizeMB": "11.4 MB",
-  "downloadUrl": "https://github.com/pendragonIV/remotelab-releases/releases/download/v2.1.2/RemoteLab-Setup.exe",
+  "downloadUrl": "https://github.com/pendragonIV/remotelab-releases/releases/download/v2.1.3/RemoteLab-Setup.exe",
   "notes": [
+    "Tự động bật chế độ Admin & UAC ngay trong lúc cài đặt lần đầu (chỉ cần bấm đồng ý 1 lần duy nhất) để thao tác được mọi cửa sổ hệ thống, ứng dụng chạy quyền Admin và màn hình khóa.",
+    "Nếu bấm từ chối quyền Admin, ứng dụng vẫn cài đặt và hoạt động bình thường ở chế độ User.",
     "Sửa lỗi không đăng nhập được tài khoản Google trên một số máy Windows.",
-    "Hỗ trợ nghe âm thanh từ xa và hiển thị chữ, màu sắc màn hình sắc nét hơn.",
-    "Tối ưu kết nối nhanh và ổn định hơn trên mạng 4G hoặc mạng công ty.",
-    "Tự động cập nhật mượt mà, giữ nguyên toàn bộ máy đã liên kết."
+    "Tự động cập nhật nền mượt mà, không hỏi lại quyền Admin."
   ]
 }
