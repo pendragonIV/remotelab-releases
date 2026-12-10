@@ -1,32 +1,32 @@
 {
-  "version": "2.2.3",
-  "releasedAt": "2026-12-10T05:55:15.897Z",
+  "version": "2.2.4",
+  "releasedAt": "2026-12-10T11:13:20.967Z",
   "fileName": "RemoteLab-Setup.exe",
-  "sizeBytes": 12494336,
+  "sizeBytes": 12501504,
   "sizeMB": "11.9 MB",
-  "downloadUrl": "https://github.com/pendragonIV/remotelab-releases/releases/download/v2.2.3/RemoteLab-Setup.exe",
+  "downloadUrl": "https://github.com/pendragonIV/remotelab-releases/releases/download/v2.2.4/RemoteLab-Setup.exe",
   "platforms": {
     "windows": {
       "fileName": "RemoteLab-Setup.exe",
-      "sizeBytes": 12494336,
+      "sizeBytes": 12501504,
       "sizeMB": "11.9 MB",
-      "downloadUrl": "https://github.com/pendragonIV/remotelab-releases/releases/download/v2.2.3/RemoteLab-Setup.exe"
+      "downloadUrl": "https://github.com/pendragonIV/remotelab-releases/releases/download/v2.2.4/RemoteLab-Setup.exe"
     },
     "ios": {
       "webUrl": "https://remote.assetlab.duckdns.org/"
     },
     "macos": {
       "fileName": "RemoteLab-macOS-universal.dmg",
-      "sizeBytes": 16919305,
+      "sizeBytes": 16928992,
       "sizeMB": "16.1 MB",
-      "downloadUrl": "https://github.com/pendragonIV/remotelab-releases/releases/download/v2.2.3/RemoteLab-macOS-universal.dmg",
-      "updateUrl": "https://github.com/pendragonIV/remotelab-releases/releases/download/v2.2.3/RemoteLab-macOS-universal.tar.gz",
+      "downloadUrl": "https://github.com/pendragonIV/remotelab-releases/releases/download/v2.2.4/RemoteLab-macOS-universal.dmg",
+      "updateUrl": "https://github.com/pendragonIV/remotelab-releases/releases/download/v2.2.4/RemoteLab-macOS-universal.tar.gz",
       "minOs": "13.0"
     }
   },
   "notes": [
-    "Khắc phục hoàn toàn lỗi không gõ được dấu chấm, phẩy, dấu hỏi, gạch dưới và các ký tự đặc biệt (`!@#$%^&*()`) khi điều khiển từ máy Mac.",
-    "Cải thiện độ chính xác cho phím mũi tên, phím chức năng (`F1`–`F12`), cụm phím số, `CapsLock` và các tổ hợp phím qua lại giữa Mac và Windows.",
-    "Giữ nguyên cả câu trong ô nhập chữ khi điều khiển từ điện thoại để dễ xem lại và chỉnh sửa tự nhiên hơn."
+    "Khắc phục hoàn toàn lỗi con trỏ chuột bị phóng to bất thường và lệch vị trí bấm khi điều khiển máy Mac (Mac ↔ Mac, Windows → Mac và trình duyệt Web).",
+    "Hiển thị và cập nhật hình dạng con trỏ chuột sắc nét, đổi tức thì khi rê qua chữ, nút bấm hoặc thanh tiêu đề trên macOS.",
+    "Cải thiện độ chính xác khi chọn và điều khiển nhiều màn hình trên máy Mac."
   ]
 }
