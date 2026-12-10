@@ -1,32 +1,33 @@
 {
-  "version": "2.2.4",
-  "releasedAt": "2026-12-10T11:13:20.967Z",
+  "version": "2.2.5",
+  "releasedAt": "2026-12-10T11:49:49.714Z",
   "fileName": "RemoteLab-Setup.exe",
-  "sizeBytes": 12501504,
+  "sizeBytes": 12505088,
   "sizeMB": "11.9 MB",
-  "downloadUrl": "https://github.com/pendragonIV/remotelab-releases/releases/download/v2.2.4/RemoteLab-Setup.exe",
+  "downloadUrl": "https://github.com/pendragonIV/remotelab-releases/releases/download/v2.2.5/RemoteLab-Setup.exe",
   "platforms": {
     "windows": {
       "fileName": "RemoteLab-Setup.exe",
-      "sizeBytes": 12501504,
+      "sizeBytes": 12505088,
       "sizeMB": "11.9 MB",
-      "downloadUrl": "https://github.com/pendragonIV/remotelab-releases/releases/download/v2.2.4/RemoteLab-Setup.exe"
+      "downloadUrl": "https://github.com/pendragonIV/remotelab-releases/releases/download/v2.2.5/RemoteLab-Setup.exe"
     },
     "ios": {
       "webUrl": "https://remote.assetlab.duckdns.org/"
     },
     "macos": {
       "fileName": "RemoteLab-macOS-universal.dmg",
-      "sizeBytes": 16928992,
-      "sizeMB": "16.1 MB",
-      "downloadUrl": "https://github.com/pendragonIV/remotelab-releases/releases/download/v2.2.4/RemoteLab-macOS-universal.dmg",
-      "updateUrl": "https://github.com/pendragonIV/remotelab-releases/releases/download/v2.2.4/RemoteLab-macOS-universal.tar.gz",
+      "sizeBytes": 17007885,
+      "sizeMB": "16.2 MB",
+      "downloadUrl": "https://github.com/pendragonIV/remotelab-releases/releases/download/v2.2.5/RemoteLab-macOS-universal.dmg",
+      "updateUrl": "https://github.com/pendragonIV/remotelab-releases/releases/download/v2.2.5/RemoteLab-macOS-universal.tar.gz",
       "minOs": "13.0"
     }
   },
   "notes": [
-    "Khắc phục hoàn toàn lỗi con trỏ chuột bị phóng to bất thường và lệch vị trí bấm khi điều khiển máy Mac (Mac ↔ Mac, Windows → Mac và trình duyệt Web).",
-    "Hiển thị và cập nhật hình dạng con trỏ chuột sắc nét, đổi tức thì khi rê qua chữ, nút bấm hoặc thanh tiêu đề trên macOS.",
-    "Cải thiện độ chính xác khi chọn và điều khiển nhiều màn hình trên máy Mac."
+    "Khắc phục triệt để lỗi lệch màn hình và con trỏ chuột khi máy Mac kết nối nhiều màn hình (chọn đúng màn hình đang xem, di chuyển và bấm chuẩn xác trên cả macOS, Windows và Web).",
+    "Dùng chữ ký cố định cho bản macOS để giữ nguyên quyền Ghi màn hình, Âm thanh và Trợ năng qua các lần tự cập nhật về sau, đồng thời bổ sung nút Làm mới quyền và Mở lại ứng dụng 1 chạm.",
+    "Sửa lỗi nhấp đúp chuột, lỗi lặp tiếng khi chuyển màn hình và tự động khôi phục hình ảnh sau khi máy Mac ngủ dậy.",
+    "Cải thiện độ ổn định khi cắm, rút hoặc sắp xếp lại nhiều màn hình trong lúc đang điều khiển từ xa trên cả Windows và macOS."
   ]
 }
