@@ -1,33 +1,32 @@
 {
-  "version": "2.2.5",
-  "releasedAt": "2026-12-10T11:49:49.714Z",
+  "version": "2.2.6",
+  "releasedAt": "2026-12-11T01:43:44.313Z",
   "fileName": "RemoteLab-Setup.exe",
   "sizeBytes": 12505088,
   "sizeMB": "11.9 MB",
-  "downloadUrl": "https://github.com/pendragonIV/remotelab-releases/releases/download/v2.2.5/RemoteLab-Setup.exe",
+  "downloadUrl": "https://github.com/pendragonIV/remotelab-releases/releases/download/v2.2.6/RemoteLab-Setup.exe",
   "platforms": {
     "windows": {
       "fileName": "RemoteLab-Setup.exe",
       "sizeBytes": 12505088,
       "sizeMB": "11.9 MB",
-      "downloadUrl": "https://github.com/pendragonIV/remotelab-releases/releases/download/v2.2.5/RemoteLab-Setup.exe"
+      "downloadUrl": "https://github.com/pendragonIV/remotelab-releases/releases/download/v2.2.6/RemoteLab-Setup.exe"
     },
     "ios": {
       "webUrl": "https://remote.assetlab.duckdns.org/"
     },
     "macos": {
       "fileName": "RemoteLab-macOS-universal.dmg",
-      "sizeBytes": 17007885,
+      "sizeBytes": 17005139,
       "sizeMB": "16.2 MB",
-      "downloadUrl": "https://github.com/pendragonIV/remotelab-releases/releases/download/v2.2.5/RemoteLab-macOS-universal.dmg",
-      "updateUrl": "https://github.com/pendragonIV/remotelab-releases/releases/download/v2.2.5/RemoteLab-macOS-universal.tar.gz",
+      "downloadUrl": "https://github.com/pendragonIV/remotelab-releases/releases/download/v2.2.6/RemoteLab-macOS-universal.dmg",
+      "updateUrl": "https://github.com/pendragonIV/remotelab-releases/releases/download/v2.2.6/RemoteLab-macOS-universal.tar.gz",
       "minOs": "13.0"
     }
   },
   "notes": [
-    "Khắc phục triệt để lỗi lệch màn hình và con trỏ chuột khi máy Mac kết nối nhiều màn hình (chọn đúng màn hình đang xem, di chuyển và bấm chuẩn xác trên cả macOS, Windows và Web).",
-    "Dùng chữ ký cố định cho bản macOS để giữ nguyên quyền Ghi màn hình, Âm thanh và Trợ năng qua các lần tự cập nhật về sau, đồng thời bổ sung nút Làm mới quyền và Mở lại ứng dụng 1 chạm.",
-    "Sửa lỗi nhấp đúp chuột, lỗi lặp tiếng khi chuyển màn hình và tự động khôi phục hình ảnh sau khi máy Mac ngủ dậy.",
-    "Cải thiện độ ổn định khi cắm, rút hoặc sắp xếp lại nhiều màn hình trong lúc đang điều khiển từ xa trên cả Windows và macOS."
+    "Khắc phục tình trạng MacBook vẫn tự tắt màn hình và tự khóa máy sau một thời gian chờ khi đã bật chế độ Không cho máy ngủ.",
+    "Ngăn macOS đưa ứng dụng chạy nền trên thanh Menu Bar vào chế độ tiết kiệm năng lượng, giúp kết nối điều khiển từ xa luôn sẵn sàng và tự khôi phục sau khi máy tỉnh giấc.",
+    "Đồng bộ mô tả và hoạt động giữ sáng màn hình thống nhất trên cả Windows và macOS."
   ]
 }
